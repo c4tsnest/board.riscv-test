@@ -48,7 +48,7 @@
         "silk_text_thickness": 0.1,
         "silk_text_upright": false,
         "zones": {
-          "min_clearance": 0.0
+          "min_clearance": 0.3
         }
       },
       "diff_pair_dimensions": [
@@ -58,7 +58,24 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "annular_width|111680000|137195000|aa6becf5-bc0f-4949-9f67-7f62793f26c3|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "annular_width|111680000|141375000|0a2ab183-6564-40bc-9cd8-5ad4ee89f10b|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "annular_width|120320000|137195000|61ef6c70-78de-4c57-a1b5-5567ba5e037f|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "annular_width|120320000|141375000|e73b3706-c628-47a5-a59d-f8b0bb50292c|00000000-0000-0000-0000-000000000000",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -517,7 +534,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "gerber/",
       "pos_files": "",
       "specctra_dsn": "",
       "step": "",
